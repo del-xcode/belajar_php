@@ -1,0 +1,15 @@
+<?php
+ function hello()
+{ 
+    echo"selamat datang di kelas TIA1";
+}
+hello();
+
+function tambah(int $a, int $b){ 
+    $hasil = $a + $b
+    return $hasil;
+}
+tambah(10,4);
+echo "$hasil dari ";
+
+?>
