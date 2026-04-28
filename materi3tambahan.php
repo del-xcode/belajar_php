@@ -21,7 +21,25 @@ function kali(int $a, int $b) {
 }
 
 echo "Hasil dari 20 * 4 adalah " . kali(20, 4) . "<br><br>";
+
+function login($username, $password)
+{
+    $hasil = login($username, $password);
+    $usernamemu = "admin";
+    $passwordmu = "12345";
+    if ($username == $usernamemu && $passwordmu) {
+        return true;
+      } else {
+        return "login gagal";
+      }
+}
+
+    
+
+
 ?>
+
+
 
 <form method="POST">
     Masukkan angka 1: <input type="number" name="angka1" required> <br>
@@ -42,6 +60,28 @@ if (isset($_POST["kirim"])) {
     echo "Hasil dari " . $n1 . " * " . $n2 . " adalah " . kali($n1, $n2);
 }
 ?>
+
+<form method="POST">
+    <input for="username">username:</label>
+    <input type="text" name="username"><br><br>
+    <input for="password">password:</label>
+    <input type="password" name="password"><br><br>
+    <input type="submit" name="login" value="login">
+</form>
+
+<?php
+if (isset($_POST["login"])) {
+    $username = $_POST["username"];
+    $newpassword = $_POST["password"];
+    if (login($newusername, $newpassword)) {
+        echo "login berhasil";
+    } else {
+        echo "login gagal";
+    }
+
+}
+
+
 
 
 
